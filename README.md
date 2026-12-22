@@ -1,76 +1,44 @@
-# ✈️ Airline Sentiment Dashboard
+<div align="center">
 
-An interactive dashboard for exploring what travellers tweeted about US airlines in February 2015. Filter by airline, date, hour and keyword, then see the mood, the busiest hours, the most common complaints and the words people used most.
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0a2352,100:72c4ff&height=200&section=header&text=Zethu%20Vanessa%20Mokoena&fontColor=ffffff&fontSize=40&animation=fadeIn&fontAlignY=36)
 
-### 🔗 [Open the live demo](https://sentiment-analysis-kxbs6nvauyycuzn9wukng4.streamlit.app)
+![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=900&color=3B8CFF&center=true&vCenter=true&width=600&lines=Junior+Software+Developer;Python+%7C+Django+%7C+Next.js+%7C+SQL;Turning+everyday+problems+into+software)
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://sentiment-analysis-kxbs6nvauyycuzn9wukng4.streamlit.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-1257b5?style=for-the-badge&logo=vercel&logoColor=white)](https://vanessamokoenaportfolio.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a2352?style=for-the-badge)](https://www.linkedin.com/in/vanezethumokoena23)
+[![Email](https://img.shields.io/badge/Email-3b8cff?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:vanessamokoena@icloud.com)
 
-<!-- Add a screenshot after you deploy: save it as docs/screenshot.png, then uncomment the line below. -->
-<!-- ![Dashboard screenshot](docs/screenshot.png) -->
+</div>
 
-## What you can do
+I'm an ICT graduate (Sol Plaatje University) in South Africa. I build web apps and business systems, and I'm open to remote roles.
 
-- **Filter everything from one sidebar.** Pick airlines, sentiments, a date range, hours of the day, a minimum label confidence, or search the tweet text. A live counter shows how many tweets match, and Reset filters puts everything back.
-- **See the overall mood.** A donut chart shows the share of positive, neutral and negative tweets, and a bar chart compares airlines, ordered from most to least negative.
-- **Follow trends.** Tweets per day and per hour of day, split by sentiment.
-- **Find out why people complained.** A ranked list of complaint reasons and a heatmap showing which airline gets which complaint.
-- **Read the words.** A word cloud for each sentiment, with links, @mentions and filler words removed.
-- **Dig into the tweets.** Read a random tweet, sort and scroll the full table, download the filtered rows as CSV, and view tweets with a location on a map.
+## Tech stack
 
-## Architecture
+**Languages**<br>
+![Languages](https://skillicons.dev/icons?i=py,js,ts,php,java,r,html,css)
 
-![Architecture diagram](docs/architecture.svg)
+**Frameworks**<br>
+![Frameworks](https://skillicons.dev/icons?i=django,react,nextjs,tailwind,bootstrap)
 
-| Layer | What it does | Tools |
-|---|---|---|
-| Data | Raw tweets, one row per tweet | `Tweets.csv` |
-| Data layer | Loads the file, parses dates, extracts latitude and longitude, adds date and hour columns, caches the result | pandas, `@st.cache_data` |
-| Filters | Builds one filtered DataFrame from the sidebar choices | Streamlit widgets |
-| Visuals | Charts, word cloud, table and map | Plotly, WordCloud, Matplotlib, `st.map` |
-| Hosting | Redeploys on every push to `main` | GitHub, Streamlit Community Cloud |
+**Data and tools**<br>
+![Tools](https://skillicons.dev/icons?i=postgres,mysql,sqlite,git,github,vercel,vscode)
 
-## Run it on your computer
+## Featured projects
 
-```bash
-git clone https://github.com/vanemokoena/sentiment-analysis.git
-cd sentiment-analysis
-python -m venv .venv
-source .venv/bin/activate        # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
-streamlit run app.py
-```
+| Project | What it does |
+|---|---|
+| [QueueCare SA](https://queuecare-sa.vercel.app) | Clinic bookings and live queues |
+| [FlowLedger SA](https://flow-ledger-sa.vercel.app) | Invoices and cash flow for small businesses |
+| [JobPilot AI](https://jobpilot-ai-smoky.vercel.app) | Vacancy matching and application tracking |
+| [Pixel Bloom](https://vanemokoena.github.io/pc-game-deals/) | PC game deals browser |
 
-Then open http://localhost:8501.
+## GitHub stats
 
-## Project structure
+<div align="center">
 
-```
-sentiment-analysis/
-├── app.py                  # the dashboard
-├── Tweets.csv              # the dataset
-├── requirements.txt        # Python packages
-├── .streamlit/
-│   └── config.toml         # theme and server settings
-└── docs/
-    └── architecture.svg    # architecture diagram
-```
+![Streak](https://streak-stats.demolab.com?user=vanemokoena&theme=tokyonight&hide_border=true)
+![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vanemokoena&layout=compact&theme=tokyonight&hide_border=true)
 
-## Deploy your own copy
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:72c4ff,100:0a2352&height=100&section=footer)
 
-1. Fork this repository.
-2. Sign in at [share.streamlit.io](https://share.streamlit.io) with GitHub.
-3. Choose **Create app**, select your fork, branch `main` and main file `app.py`.
-4. Click **Deploy**.
-
-## Data
-
-The [Twitter US Airline Sentiment](https://www.kaggle.com/datasets/crowdflower/twitter-airline-sentiment) dataset (about 14,600 tweets from February 2015). Each tweet is labelled positive, neutral or negative, and negative tweets include a reason such as "Late Flight" or "Customer Service Issue".
-
-## Credits
-
-This project started from the Airline Sentiment Analysis Dashboard by Akanksha Tetwar. I updated it for current Streamlit and Python versions and redesigned the interface, filters and charts.
-
-## Author
-
-**Vanessa Mokoena**: [GitHub](https://github.com/vanemokoena) · [LinkedIn](https://linkedin.com/in/vanezethumokoena23)
+</div>
