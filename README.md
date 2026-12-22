@@ -4,7 +4,7 @@
 
 ![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=900&color=3B8CFF&center=true&vCenter=true&width=600&lines=Junior+Software+Developer;Python+%7C+Django+%7C+Next.js+%7C+SQL;Turning+everyday+problems+into+software)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-1257b5?style=for-the-badge&logo=vercel&logoColor=white)](https://vanessamokoenaportfolio.vercel.app)
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0a2352?style=for-the-badge)](https://www.linkedin.com/in/vanezethumokoena23)
 [![Email](https://img.shields.io/badge/Email-3b8cff?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:vanessamokoena@icloud.com)
 
